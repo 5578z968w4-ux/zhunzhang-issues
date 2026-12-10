@@ -1,0 +1,59 @@
+name: 問題回報
+description: 明帳使用時遇到錯誤或結果不對
+labels: ["問題"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Issues 所有人都看得到。請勿貼上帳號密碼、Google 帳號電子郵件、記帳網址、試算表連結、真實的記帳內容，以及能辨識個人或家庭的資料；截圖前先遮住。
+  - type: input
+    id: version
+    attributes:
+      label: 版本與組建代碼
+      description: 記帳網頁的「成員與系統 → 使用資訊」，例如 0.1.0-alpha.8（組建 e45cbd39）
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 操作步驟
+      description: 從哪個畫面開始、按了什麼
+      placeholder: |
+        1. 開啟記帳網頁
+        2. 在儀表板按「新增支出」
+        3. ...
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: 畫面顯示的內容
+      description: 錯誤訊息原文，或和預期不同的地方。可附截圖（先遮住敏感內容）。
+    validations:
+      required: true
+  - type: dropdown
+    id: device
+    attributes:
+      label: 使用的裝置
+      options:
+        - 電腦瀏覽器
+        - iPhone（Safari 或 Chrome）
+        - Android（Chrome）
+        - LINE 或其他 App 內開啟
+        - 其他
+  - type: dropdown
+    id: stage
+    attributes:
+      label: 發生在哪個階段
+      options:
+        - 安裝（建立副本、首次設定、部署）
+        - 日常記帳與查帳
+        - 更新程式
+        - 其他
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: 確認
+      options:
+        - label: 內容沒有帳號密碼、電子郵件、記帳網址、試算表連結、真實的記帳內容或可辨識個人的資料
+          required: true
