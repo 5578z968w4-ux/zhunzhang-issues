@@ -1,5 +1,5 @@
 name: 功能建議
-description: 希望明帳新增或調整的地方
+description: 希望準帳新增或調整的地方
 labels: ["建議"]
 body:
   - type: textarea

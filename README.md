@@ -1,6 +1,6 @@
-# 明帳：問題回報
+# 準帳：問題回報
 
-這裡只用來回報「明帳｜自己的試算表記帳本（Google 試算表範本版）」的問題與建議，不放程式碼。
+這裡只用來回報「準帳｜自己的試算表記帳本（Google 試算表範本版）」的問題與建議，不放程式碼。
 
 - 作品頁與下載：https://www.tongge.tw/works/accounting/
 - 安裝教學：https://www.tongge.tw/works/accounting/install.html

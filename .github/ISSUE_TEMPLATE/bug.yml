@@ -1,5 +1,5 @@
 name: 問題回報
-description: 明帳使用時遇到錯誤或結果不對
+description: 準帳使用時遇到錯誤或結果不對
 labels: ["問題"]
 body:
   - type: markdown
