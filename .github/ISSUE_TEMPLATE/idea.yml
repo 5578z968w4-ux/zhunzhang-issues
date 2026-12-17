@@ -2,6 +2,10 @@ name: 功能建議
 description: 希望準帳新增或調整的地方
 labels: ["建議"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        **2026-12-18 起請改用[回報表單](https://www.tongge.tw/works/accounting/feedback.html)**（不用登入、內容不公開）。這裡不再處理新的 Issue。
   - type: textarea
     id: need
     attributes:

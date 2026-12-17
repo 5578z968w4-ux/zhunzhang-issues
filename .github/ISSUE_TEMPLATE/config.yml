@@ -1,5 +1,8 @@
 blank_issues_enabled: false
 contact_links:
+  - name: 回報問題或建議（請用這個）
+    url: https://www.tongge.tw/works/accounting/feedback.html
+    about: 2026-12-18 起改用回報表單：不用登入、內容不公開。這個儲存庫不再收新的 Issue。
   - name: 安裝教學與常見問題
     url: https://www.tongge.tw/works/accounting/install.html
     about: 回報前先看「遇到問題怎麼辦」。

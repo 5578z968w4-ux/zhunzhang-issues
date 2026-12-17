@@ -5,6 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
+        **2026-12-18 起請改用[回報表單](https://www.tongge.tw/works/accounting/feedback.html)**（不用登入、內容不公開）。這裡不再處理新的 Issue。
         Issues 所有人都看得到。請勿貼上帳號密碼、Google 帳號電子郵件、記帳網址、試算表連結、真實的記帳內容，以及能辨識個人或家庭的資料；截圖前先遮住。
   - type: input
     id: version
